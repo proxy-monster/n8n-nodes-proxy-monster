@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-proxy-monster.proxyMonster",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "Data & Storage"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/proxy-monster/docs/blob/main/docs/authentication.md"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/proxy-monster/n8n-nodes-proxy-monster#readme"
+			}
+		]
+	}
+}

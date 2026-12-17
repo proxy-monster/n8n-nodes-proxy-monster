@@ -1,0 +1,58 @@
+{
+	"name": "n8n-nodes-proxy-monster",
+	"version": "0.1.0",
+	"description": "n8n node for proxy.monster: quote and buy residential, ISP, datacenter and IPv6 proxies, list services, generate proxy lines and read usage.",
+	"license": "MIT",
+	"homepage": "https://github.com/proxy-monster/n8n-nodes-proxy-monster",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"proxy",
+		"proxies",
+		"residential-proxies",
+		"isp-proxies",
+		"datacenter-proxies",
+		"ipv6-proxies",
+		"proxy.monster"
+	],
+	"author": {
+		"name": "proxy.monster",
+		"email": "contact@proxy.monster"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/proxy-monster/n8n-nodes-proxy-monster.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/ProxyMonsterApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/ProxyMonster/ProxyMonster.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.6.4",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
