@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-proxy-monster",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node for proxy.monster: quote and buy residential, ISP, datacenter and IPv6 proxies, list services, generate proxy lines and read usage.",
 	"license": "MIT",
 	"homepage": "https://github.com/proxy-monster/n8n-nodes-proxy-monster",
